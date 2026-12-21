@@ -1,0 +1,25 @@
+[workspace]
+authors = ["Shreyas Sathyamangalam"]
+channels = ['conda-forge']
+name = "survival_analysis"
+platforms = ['osx-arm64']
+version = "0.1.0"
+exclude-newer = "7d"
+
+[tasks]
+
+[dependencies]
+python = ">=3.12,<3.14"
+pandas = "~=3.1.0"
+numpy = "~=2.4.0"
+tqdm = "~=4.67.0"
+scikit-learn = "~=1.10.0"
+matplotlib = "~=3.11.0"
+setuptools = ">=75.0"
+fastparquet = ">=2024.11.0"
+lifelines = "~=0.30.0"
+seaborn = "~=0.13.2"
+
+[pypi-dependencies]
+marimo = "~=0.26.0"
+hazardous = "~=0.2.0"
