@@ -1,0 +1,28 @@
+{
+  // Fallback interpreter: used only until you pick one via "Python: Select Interpreter".
+  // Once you pick another pixi env (test, EDA, ...), VS Code remembers it per workspace.
+  "python.defaultInterpreterPath": "${workspaceFolder}/.pixi/envs/default/bin/python",
+
+  // Pixi manages activation: use `pixi run ...` or `pixi shell` instead of
+  // auto-activating an environment in every new terminal.
+  "python.terminal.activateEnvironment": false,
+
+  // Keep pixi environments and caches out of watchers, search and the explorer
+  "files.watcherExclude": {
+    "**/.pixi/**": true,
+    "**/__pycache__/**": true,
+    "**/.ruff_cache/**": true,
+    "**/__marimo__/**": true,
+    "**/.ipynb_checkpoints/**": true
+  },
+  "search.exclude": {
+    "**/.pixi": true,
+    "**/pixi.lock": true,
+    "**/__marimo__": true
+  },
+  "files.exclude": {
+    "**/.pixi": true,
+    "**/__pycache__": true,
+    "**/.ruff_cache": true
+  }
+}
