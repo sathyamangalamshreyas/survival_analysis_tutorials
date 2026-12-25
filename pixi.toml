@@ -21,7 +21,10 @@ lifelines = "~=0.30.0"
 seaborn = "~=0.13.2"
 scikit-survival = "~=0.28.0"
 shap = "~=0.54.1"
+phik = "~=0.12.5"
+plotly = ">=7.2.0,<8"
 
 [pypi-dependencies]
 marimo = "~=0.26.0"
 hazardous = "~=0.2.0"
+optuna = ">=5.1.0, <6"
